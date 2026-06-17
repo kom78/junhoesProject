@@ -426,7 +426,7 @@ class 찬민 extends HorseDefs{
         c -= 15;
         d -= 15;
         f -= 15;
-        currentPosX+=45;
+        currentPosX+=45; 
     }
 
     // 프로퍼티 모음
