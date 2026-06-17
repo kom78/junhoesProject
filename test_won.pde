@@ -12,5 +12,5 @@ void endingScene() {
 
     if(endingSound.isPlaying() == false) 
         endingSound.play();
-        지금너의시발순위는();
+        // 지금너의시발순위는();
 }

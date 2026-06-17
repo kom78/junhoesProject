@@ -35,7 +35,7 @@ void miningDisplay()
   textMode(CENTER);
   textSize(20);
   fill(0);
-  text(bettingSystem.getCurrentMoney(), 550, 195);
+  text(bettingSystem.getCurrentMoney(), 560, 195);
 }
 
 void chooseBettingAmountDisplay() //베팅할 금액 선택 인터페이스

@@ -72,7 +72,7 @@ class Betting
         decrease10MoneySystem();
         isDecreaseMoneying = true;
       }
-      else if(pointInRect(mouseX, mouseY, 510, 470, 220, 60)) // 베팅금 확정
+      else if(pointInRect(mouseX, mouseY, 530, 500, 170, 60)) // 베팅금 확정
       {
         isBetting = false;
       }

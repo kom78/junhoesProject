@@ -54,22 +54,11 @@ void state() {
     {
         isGameRetry = true;
         image(back11, width/2, height/2);
-        textSize(22);
-        fill(255);
+        textSize(80);
+        fill(0);
         // rank 어딨누
         text(currentRank, width / 2, height / 2);
     } 
         
-    if (ending == true) {endingScene();}
-}
-
-    int[] 시발 = new int[100];
-
-void 지금너의시발순위는(){
-    for(int i = 0; i < 시발.length; i++){
-        if (시발[i] != 0) continue;
-        시발[i] = currentRank;
-        fill(0);
-    text(시발[i], width/2, height/2);
-    }
+    if (ending == true) endingScene();
 }
