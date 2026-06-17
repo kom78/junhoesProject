@@ -20,6 +20,7 @@ HorseDefs pikaHorse;
 HorseDefs sibarHorse;
 HorseDefs unicon;
 HorseDefs happyHorse;
+HorseDefs _찬민;
 
 HorseNumUI horse1;
 HorseNumUI horse2;
@@ -32,7 +33,7 @@ HorseRace hr;
 boolean gameClose;
 
 void setup(){
-    size(2400, 1350, P2D);
+    size(1200, 675, P2D);
     //fullScreen();
     pixelDensity(1);
     frameRate(60);

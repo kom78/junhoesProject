@@ -6,7 +6,7 @@ void gameDraw()
   interfaceUpdate(); //Interface.pde안에 존재
   bettingSystem.bettingUpdate(); //bettingClass 안에 존재
   gameRetry();
-  println(mouseX, mouseY);
+  // println(mouseX, mouseY);
   reset();
 }
 

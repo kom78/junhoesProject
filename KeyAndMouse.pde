@@ -14,8 +14,8 @@ void mouseReleased()
   }
 
   if (gameState == 1) { // 잠금화면에서 태블릿 안에 클릭해야 시작
-    if ((mouseX > 830) && (mouseX < 1630)) { 
-      if ((mouseY > 131) && (mouseY < 1220)) {
+    if ((mouseX > 415) && (mouseX < 815)) { 
+      if ((mouseY > 65) && (mouseY < 610)) {
         gameState = 2;
       }
     }
@@ -27,7 +27,7 @@ void mouseReleased()
       gameState = 3;
     }
     // 경마 앱 들어가기
-    else if (mouseX > 920 && mouseX < 1080 && mouseY > 200 && mouseY < 360) {
+    else if (mouseX > 460 && mouseX < 540 && mouseY > 100 && mouseY < 180) {
       gameState = 4;
     }
     // 세팅 화면 들어가기
@@ -52,12 +52,12 @@ void mouseReleased()
   }
   else if (gameState == 4) { 
     // 말 선택 UI
-    if (mouseX > 1230 && mouseX < 1580) {
-      if (mouseY > 200 && mouseY < 300) { selectH = 0; select(); }
-      else if (mouseY > 400 && mouseY < 500) { selectH = 1; select(); }
-      else if (mouseY > 600 && mouseY < 700) { selectH = 2; select(); }
-      else if (mouseY > 800 && mouseY < 900) { selectH = 3; select(); }
-      else if (mouseY > 1000 && mouseY < 1100) { selectH = 4; select(); }
+    if (mouseX > 615 && mouseX < 790) {
+      if (mouseY > 100 && mouseY < 150) { selectH = 0; select(); }
+      else if (mouseY > 200 && mouseY < 250) { selectH = 1; select(); }
+      else if (mouseY > 310 && mouseY < 350) { selectH = 2; select(); }
+      else if (mouseY > 420 && mouseY < 400) { selectH = 3; select(); }
+      else if (mouseY > 520 && mouseY < 550) { selectH = 4; select(); }
     }
     // 뒤로 가기
     if (mouseX > 865 && mouseX < 920 && mouseY > 155 && mouseY < 190) {
@@ -66,7 +66,7 @@ void mouseReleased()
   }
   else if (gameState == 5) { // 배팅 화면
     // 아마 레이스 시작
-    if (mouseX > 1063 && mouseX < 1419 && mouseY > 1003 && mouseY < 1129) {
+    if (mouseX > 530 && mouseX < 710 && mouseY > 500 && mouseY < 615) {
       if(bettingSystem.getCurrentBettingMoney() != 0)
         {
             BettingNpc();

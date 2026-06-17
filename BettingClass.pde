@@ -45,13 +45,13 @@ class Betting
       
       // if(pointInRect(mouseX, mouseY, width / 2 + bettingAmountW - (bettingAmountW / 2), height / 2 - (bettingAmountH / 2),
       // bettingAmountW, bettingAmountH)) //베팅금 상승
-      if (pointInRect(mouseX, mouseY, 1240, 850, 100, 100))
+      if (pointInRect(mouseX, mouseY, 620, 425, 50, 50))
       {
         isDecreaseMoneying = false;
         increaseMoneySystem();
         isIncreaseMoneying = true;
       }
-      if (pointInRect(mouseX, mouseY, 1360, 850, 100, 100))
+      if (pointInRect(mouseX, mouseY, 680, 425, 50, 50))
       {
         isDecreaseMoneying = false;
         increase10MoneySystem();
@@ -60,27 +60,27 @@ class Betting
 
       // else if(pointInRect(mouseX, mouseY, width / 2 - bettingAmountW - (bettingAmountW / 2), height / 2 - (bettingAmountH / 2),
       // bettingAmountW, bettingAmountH)) //베팅금 감소
-      else if (pointInRect(mouseX, mouseY, 1130, 850, 100, 100))
+      else if (pointInRect(mouseX, mouseY, 565, 430, 50, 50))
       {
         isIncreaseMoneying = false;
         decreaseMoneySystem();
         isDecreaseMoneying = true;
       }
-      else if (pointInRect(mouseX, mouseY, 1010, 850, 100, 100))
+      else if (pointInRect(mouseX, mouseY, 505, 430, 50, 50))
       {
         isIncreaseMoneying = false;
         decrease10MoneySystem();
         isDecreaseMoneying = true;
       }
-      else if(pointInRect(mouseX, mouseY, 1020, 940, 440, 120)) // 베팅금 확정
+      else if(pointInRect(mouseX, mouseY, 510, 470, 220, 60)) // 베팅금 확정
       {
         isBetting = false;
       }
-      else if(pointInRect(mouseX, mouseY, 1510, 850, 150, 100)) //올인
+      else if(pointInRect(mouseX, mouseY, 750, 430, 75, 50)) //올인
       {
         currentBettingMoney = currentMoney;
       }
-      else if(pointInRect(mouseX, mouseY, 850, 850, 150, 100)) // 베팅금 회수
+      else if(pointInRect(mouseX, mouseY, 425, 425, 75, 50)) // 베팅금 회수
       {
         currentBettingMoney = 0;
       }

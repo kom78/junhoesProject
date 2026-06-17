@@ -19,6 +19,7 @@ void HorseSetting(){
     sibarHorse = new Nakta("Sibar1.png", "Sibar2.png", "Sibar3.png", "Sibar4.png", "Sibar5.png");
     unicon = new SimpleHorse("Unicon1.png", "Unicon2.png", "Unicon3.png", "Unicon4.png", "Unicon5.png");
     happyHorse = new SimpleHorse("HappyHorse1.png", "HappyHorse2.png", "HappyHorse3.png", "HappyHorse4.png", "HappyHorse5.png");
+    _찬민 = new 찬민("찬민1.png", "찬민2.png", "찬민3.png", "찬민4.png" ,"찬민5.png");
     // 작명 실수
     pikaHorse = new SimpleHorse("PikaHorse.png", "PikaHorse2.png", "PikaHorse3.png", "PikaHorse4.png", "PikaHorse5.png");
 
@@ -32,6 +33,7 @@ void HorseSetting(){
     horses[6] = sibarHorse;
     horses[7] = unicon;
     horses[8] = happyHorse;
+    horses[9] = _찬민;
 
     // CreateRandomHorse에서 다룬다.
     currentHorse = new HorseDefs[5];

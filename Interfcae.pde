@@ -19,13 +19,13 @@ void interfaceUpdate()
   }
   else if (gameState == 11 && ending != true) {
     textMode(CENTER);
-    textSize(50);
+    textSize(20);
     fill(0);
-    text(bettingSystem.getCurrentMoney(), 990, 630);
+    text(bettingSystem.getCurrentMoney(), 495, 315);
     if (bettingSystem.getCurrentMoney() >= 1000000) {
       noFill();
-      rect(1085, 680, 300, 100);
-      text("pay off debt", 1115, 750);
+      rect(540, 340, 150, 50);
+      text("pay off debt", 560, 375);
     }
   }
 }
@@ -33,24 +33,24 @@ void interfaceUpdate()
 void miningDisplay()
 {
   textMode(CENTER);
-  textSize(50);
+  textSize(20);
   fill(0);
-  text(bettingSystem.getCurrentMoney(), 1135, 390);
+  text(bettingSystem.getCurrentMoney(), 550, 195);
 }
 
 void chooseBettingAmountDisplay() //베팅할 금액 선택 인터페이스
 {
-  textSize(70);
+  textSize(50);
   textMode(CENTER);
   //금액 표시
   fill(0);
-  text(bettingSystem.getCurrentBettingMoney(), 950, 780);
+  text(bettingSystem.getCurrentBettingMoney(), 475, 390);
 
-  textSize(50);
+  textSize(20);
   textMode(CENTER);
-  text(bettingSystem.getCurrentMoney(), 1150, 640);
+  text(bettingSystem.getCurrentMoney(), 575, 320);
 
-  if (mousePressed && mouseX > 865 && mouseX < 920 && mouseY > 155 && mouseY < 190) {
+  if (mousePressed && mouseX > 430 && mouseX < 460 && mouseY > 75 && mouseY < 95) {
     gameState = 2;
   }
 }

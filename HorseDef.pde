@@ -8,7 +8,7 @@ class HorseDefs{
     protected float currentPosX = 0;
     protected float currentPosY = 0;
 
-    protected int endLineDist = 155;
+    protected int endLineDist = 155/2;
 
     protected float moveSpeed = 0;
 
@@ -23,6 +23,12 @@ class HorseDefs{
     protected boolean gameEnd = false;
 
     // public void InitializeImg(){}
+
+    float skillTime = 0;
+    float skillEndTime = 200;
+    boolean isSkill = false;
+
+    float lastPosY;
 
     public void InitializePos(float currentPosX, float currentPosY){}
 
@@ -45,5 +51,9 @@ class HorseDefs{
     public float GetCurrentPosY(){ return currentPosY; }
 
     public boolean GetGameEnd(){ return gameEnd; }
+
+
+
+    public void 찬민이의개쩌는반칙기술임청년(){}
 
 }

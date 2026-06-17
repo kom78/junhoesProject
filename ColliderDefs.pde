@@ -19,7 +19,7 @@ class Collider{
     }
 
     public float 딱딱한벽에맞으면아파요시발(float currentPosX){
-        if (currentPosX < 50) return 50.1f;
+        if (currentPosX < 55/1.5) return 55.1/1.5;
         else return 0;
     }
 

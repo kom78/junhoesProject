@@ -8,6 +8,7 @@ void Updates(){
     // 이거 테스트임 지워야됨ㅇㅇ
     SetMoveAllSpeed(a, b, c, d, f);
     CreateRandomSpeed();
+    찬민이의기술();
 
     승리확인조건이다맨이야();
 }
@@ -20,6 +21,12 @@ void HorseManagemet(){
         currentHorse[i].DrawCollider();
         currentHorse[i].DrawImg();
         currentHorse[i].Movement();
+    }
+}
+
+void 찬민이의기술(){
+    for (int i = 0; i < currentHorse.length; i++){
+        if (currentHorse[i] == _찬민) _찬민.찬민이의개쩌는반칙기술임청년();
     }
 }
 
